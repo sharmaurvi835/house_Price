@@ -11,7 +11,7 @@ label{
 button{
     color: white;
     background-color: blue;
-    width: 660px;
+    width: 330px;
     line-height: 30px;
     margin-left: 10px;
     border-radius: 3px;
@@ -22,7 +22,7 @@ h2{
 .container{
     max-width: 1000px;
     margin: 50px 30px;
-    background-color: aliceblue;
+    background-color: rgb(19, 25, 31);
 }
 input{
     margin-bottom: 10px;
