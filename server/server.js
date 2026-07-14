@@ -1,5 +1,5 @@
 const express = require("express");
-const cors = require("cors");
+const cors = require("cors"); //read
 const Prediction =require("./models/prediction");
 const mongoose = require("mongoose");
 require("dotenv").config();
@@ -24,6 +24,7 @@ app.use(express.json());
 // ================= Home Route =================
 app.get("/", (req, res) => {
     res.send("Welcome to House Price Prediction Backend");
+    
 });
 
 // ================= Predict Price API =================
